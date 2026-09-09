@@ -25,7 +25,6 @@
 
 ### 🛠️ Other things I've built
 
-- **[ResumeEditor](https://github.com/aobwocha/ResumeEditor)** - Python CLI that generates a tailored resume and cover letter per job posting, using Gemini and my own project READMEs as grounding context
 - **[UniNotes](https://github.com/aobwocha/UniNotes)** - Full-stack note-taking app (React + Vite, Django REST API, PostgreSQL) for organizing university notes by course, with JWT auth and a Dockerized local setup
 - **[GraphMind](https://github.com/aobwocha/GraphMind)** - Personal knowledge graph tool with a D3.js force-directed graph on the frontend and a Spring Boot + GraphQL + PostgreSQL backend, built to explore how ideas connect
 
