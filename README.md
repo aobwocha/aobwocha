@@ -23,7 +23,7 @@
 4. **[Amazon-Price-Extension](https://github.com/aobwocha/Amazon-Price-Extension)** - JavaScript Chrome extension that scrapes and analyzes product pricing from Amazon search results. Calculates key metrics like average, median, quartiles, and standard deviation locally for the top 30 listings
 5. **[Resume-RAG-Agent](https://github.com/aobwocha/Resume-RAG-Agent)** - An automated job application generator powered by the Google Gemini API. Fetches job descriptions and GitHub project READMEs asynchronously to produce tailored LaTeX resumes and cover letters via RAG
 
-### 🛠️ Other things I've built
+### Other things I've built
 
 - **[UniNotes](https://github.com/aobwocha/UniNotes)** - Full-stack note-taking app (React + Vite, Django REST API, PostgreSQL) for organizing university notes by course, with JWT auth and a Dockerized local setup
 - **[GraphMind](https://github.com/aobwocha/GraphMind)** - Personal knowledge graph tool with a D3.js force-directed graph on the frontend and a Spring Boot + GraphQL + PostgreSQL backend, built to explore how ideas connect
